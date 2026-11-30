@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cole's About Me</title>
+</head>
+<body>
+<h1>Welcome to My Page</h1>
+<h2>About Me</h2>
+<p>My name is Cole, I am from Phillipsburg, New Jersey, and I am studying Informatics at Indiana University. </p>
+<h2>My Hobbies</h2>
+<ul>
+<li>Playing golf</li>
+<li>Hanging out with friends</li>
+<li>Watching Sports</li>
+</ul>
+<details>
+<summary>A Fun Fact About Me</summary>
+<p>I have been to all 30 Major League Baseball Stadiums!</p>
+</details>
+</body>
+</html>
