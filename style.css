@@ -1,11 +1,6 @@
 body {
-  
+  background-color: indianred;
+  color: white;
+  font-family: Georgia, "Times New Roman", serif;
 }
-
-.my-work {
-  
-}
-
-.work-card {
-  
-}
+h1 {color: black; text-decoration: underline; text-align: center}
